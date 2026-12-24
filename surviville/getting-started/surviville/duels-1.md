@@ -25,7 +25,7 @@ Open your Battle Pass with /battlepass.
 
 Everyone gets the free pass for no cost. The free track has rewards spread across all 60 tiers and is a great way to earn crate keys, minerals, currency, and more just by playing.
 
-The Premium Pass unlocks the premium reward track which runs alongside the free track. Premium players claim rewards at almost every single tier and get significantly more vbits across the entire season, plus milestone bonuses and a Rune Crate Key at tier 60. The Premium Pass is available on the store at store.surviville.org.
+The Premium Pass unlocks the premium reward track which runs alongside the free track. Premium players claim rewards at almost every single tier and get significantly more vbits across the entire season, plus milestone bonuses and a Rune Crate Key at tier 60. The Premium Pass is available on the store at store.villemc.org.
 
 Premium players still receive all free track rewards on top of their premium rewards.
 

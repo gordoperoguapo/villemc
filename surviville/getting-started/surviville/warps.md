@@ -65,10 +65,10 @@ The number of warps you can set depends on your rank.
 
 ⭐ **Default** - 1 warp\
 ⭐ **Mortal** - 2 warps\
-⭐ **Wanderer** - 3 warps\
-⭐ **Rogue** - 4 warps\
-⭐ **Sovereign** - 5 warps\
-⭐ **Radiant** - 5 warps\
+⭐ **Wanderer** - 4 warps\
+⭐ **Rogue** - 6 warps\
+⭐ **Sovereign** - 6 warps\
+⭐ **Radiant** - 6 warps\
 ⭐ **Mythic** - 10 warps\
 ⭐ **Eternal** - 20 warps
 

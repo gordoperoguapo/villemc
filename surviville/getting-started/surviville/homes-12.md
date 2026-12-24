@@ -21,7 +21,7 @@ vbits are accepted in the rank store and various premium menus across VilleMC. T
 
 #### Buy from the Store
 
-The most direct way. Purchase vbits from the online store at **store.villemc.net** for $1.00 per vbit. Buying supports the server and gives you instant access to the currency.
+The most direct way. Purchase vbits from the online store at **store.villemc.org** for $1.00 per vbit. Buying supports the server and gives you instant access to the currency.
 
 #### Earn In-Game
 

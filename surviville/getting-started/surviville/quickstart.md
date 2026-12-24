@@ -10,9 +10,9 @@ icon: joomla
 
 ## Free Tier:
 
-**Mortal** - 2 houses, 2 warps. 2 vaults\
-**Wanderer** - 3 houses, 3 warps. 3 vaults\
-**Rogue** - 4 houses, 4 warps. 4vaults
+**Mortal** - 4 houses, 2 warps. 4 vaults\
+**Wanderer** - 6 houses, 4 warps. 6 vaults\
+**Rogue** - 8 houses, 6 warps. 8 vaults
 
 ## Sovereign
 
@@ -32,7 +32,7 @@ icon: joomla
 
 ⭐ Custom chat prefix to display your rank.\
 ⭐ 10 personal vaults for extra storage (/pv).\
-⭐ Set up to 8 homes for quick teleportation.
+⭐ Set up to 10 homes for quick teleportation.
 
 \
 **Radiant**
@@ -56,7 +56,7 @@ icon: joomla
 ⭐ 15 personal vaults for even more storage (/pv).\
 ⭐ Set up to **15 homes** for easy teleportation.\
 ⭐ **Mine spawners** with Silk Touch to move them freely.\
-⭐ Set up to **5 personal warps** for quick access to favorite locations.
+⭐ Set up to **6 personal warps** for quick access to favorite locations.
 
 \
 **Mythic**
@@ -73,7 +73,7 @@ icon: joomla
 
 ⭐ Custom chat prefix to showcase your legendary status.\
 ⭐ 35 personal vaults for massive storage (/pv).\
-⭐ Set up to **15 homes** for quick teleportation.\
+⭐ Set up to **35 homes** for quick teleportation.\
 ⭐ Create up to **10 player warps** for convenient travel.
 
 \
@@ -99,4 +99,3 @@ icon: joomla
 {% hint style="info" %}
 Want to join the community? Head to the [Discord](https://discord.gg/ht7EjT8PuE)!
 {% endhint %}
-

@@ -15,7 +15,7 @@ Crates are a way to earn exclusive rewards ranging from in-game currency and use
 
 Each crate requires its matching key to open. Walk up to a crate at spawn and right-click it with the key in your hand. A spinning preview animation plays showing the possible rewards before landing on your result. You can also preview what a crate contains before opening by right-clicking without a key.\
 \
-![](<../../.gitbook/assets/image (17).png>)                                   ![](<../../.gitbook/assets/image (18).png>)
+![](<../../.gitbook/assets/image (17).png>) ![](<../../.gitbook/assets/image (18).png>)
 
 ***
 
@@ -102,4 +102,4 @@ Rune Crate rewards are powerful custom items, exclusive gear sets, and high-valu
 ⭐ Reward Crate keys can drop keys for every higher tier crate so opening them consistently is always worth it.\
 ⭐ Cosmetic rewards are purely visual and do not give any gameplay advantage.\
 ⭐ Monthly Crate loot is time limited. Once the month ends the current set is gone for good.\
-⭐ Keys can be earned through voting, weekend events, competitions, in-game contests, and the store at store.surviville.org.
+⭐ Keys can be earned through voting, weekend events, competitions, in-game contests, and the store at store.villemc.org.

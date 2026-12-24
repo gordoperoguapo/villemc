@@ -31,9 +31,9 @@ To open your vault, simply type `/pv` followed by the vault number you want to o
 The number of vaults you can access depends on your rank.
 
 ⭐ **Default** - 1 vault\
-⭐ **Mortal** - 3 vault\
-⭐ **Wanderer** - 5 vault\
-⭐ **Rogue** - 8 vault\
+⭐ **Mortal** - 4 vaults\
+⭐ **Wanderer** - 6 vaults\
+⭐ **Rogue** - 8 vaults\
 ⭐ **Sovereign** - 10 vaults\
 ⭐ **Radiant** - 15 vaults\
 ⭐ **Mythic** - 35 vaults\

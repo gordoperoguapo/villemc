@@ -33,12 +33,12 @@ To set a home, simply stand where you want to save it and type `/sethome <name>`
 The number of homes you can set depends on your rank.
 
 ⭐ **Default** - 1 home\
-⭐ **Mortal** - 2 home\
-⭐ **Wanderer** - 3 home\
-⭐ **Rogue** - 5 home\
-⭐ **Sovereign** - 8 homes\
+⭐ **Mortal** - 4 homes\
+⭐ **Wanderer** - 6 homes\
+⭐ **Rogue** - 8 homes\
+⭐ **Sovereign** - 10 homes\
 ⭐ **Radiant** - 15 homes\
-⭐ **Mythic** - 30 homes\
+⭐ **Mythic** - 35 homes\
 ⭐ **Eternal** - Unlimited homes
 
 ***
