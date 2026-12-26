@@ -138,6 +138,5 @@ Late game wealth is about efficiency. Surplus crate keys, spare cosmetics, extra
 ⭐ Envoys, votes, crates, and the Battle Pass all pay out vbits, so active players earn premium currency without spending a dime.<br>
 
 {% hint style="info" %}
-Want to join the community? Head to the [Discord](https://discord.gg/ht7EjT8PuE)!
+Want to join the community? Head to the [Discord](https://discord.gg/WKupxBE8Sv)!
 {% endhint %}
-
