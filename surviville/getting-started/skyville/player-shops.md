@@ -17,7 +17,7 @@ Player shops let you buy items from other players and sell your own, right from 
 * Look at the container and type `/quickshop create <price>` (example: `/quickshop create 50` sells at $50 per item)
 * Put stock in the container. Your shop sells from what is inside it
 
-Creating a shop is free. A new shop starts out selling. Buy shops work the other way: other players sell items to your shop and you pay them, so keep money in your balance and room in the container.
+Creating a shop costs $10, and changing its price costs $50. A new shop starts out selling. Buy shops work the other way: other players sell items to your shop and you pay them, so keep money in your balance and room in the container.
 
 ***
 

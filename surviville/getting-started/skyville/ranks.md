@@ -25,11 +25,9 @@ icon: crown
 #### **Additional Perks:**
 
 ⭐ Custom chat prefix to display your rank.\
-⭐ Adept kit with exclusive gear.\\
+⭐ Adept kit with exclusive gear.
 
-\
-**Sage**
---------
+## Sage
 
 #### **Commands:**
 
@@ -46,16 +44,13 @@ icon: crown
 
 ⭐ Custom chat prefix to display your rank.\
 ⭐ Sage kit with exclusive gear.\
-⭐ Everything from Adept.\\
+⭐ Everything from Adept.
 
-\
-**Oracle**
-----------
+## Oracle
 
 #### **Commands:**
 
 ✅ **/is fly** - Soar through the skies on your island.\
-✅ **/is settings** - Manage your island settings.\
 ✅ **/sit** - Take a seat anywhere and relax in style.\
 ✅ **/bellyflop** - Make a splash with this fun and dramatic move.
 
@@ -63,11 +58,9 @@ icon: crown
 
 ⭐ Custom chat prefix to display your rank.\
 ⭐ Oracle kit with exclusive gear.\
-⭐ Everything from Adept and Sage.\\
+⭐ Everything from Adept and Sage.
 
-\
-**Luminary**
-------------
+## Luminary
 
 #### **Commands:**
 
@@ -79,4 +72,4 @@ icon: crown
 
 ⭐ Custom chat prefix to display your rank.\
 ⭐ Luminary kit with exclusive gear.\
-⭐ Everything from Adept, Sage, and Oracle.\\
+⭐ Everything from Adept, Sage, and Oracle.

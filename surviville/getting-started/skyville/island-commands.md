@@ -17,7 +17,7 @@ Everything you can do with your island is controlled through the `/is` command. 
 ✅ **/is create** - Create a new island.\
 ✅ **/is home** - Teleport to your island.\
 ✅ **/is go** - Teleport to your island (same as /is home).\
-✅ **/is spawn** - Teleport to spawn.\\
+✅ **/spawn** - Teleport to spawn.
 
 ***
 
@@ -28,7 +28,7 @@ Everything you can do with your island is controlled through the `/is` command. 
 ✅ **/is setwarp** - Create a warp point on your island.\
 ✅ **/is delwarp** - Delete one of your island warps.\
 ✅ **/is warps** - List all warps on your island.\
-✅ **/is visit** - Visit another player's island.\\
+✅ **/is visit** - Visit another player's island.
 
 ***
 
@@ -44,7 +44,7 @@ Everything you can do with your island is controlled through the `/is` command. 
 ✅ **/is transfer** - Transfer island leadership to another member.\
 ✅ **/is expel** - Remove a visitor from your island.\
 ✅ **/is ban** - Ban a player from visiting your island.\
-✅ **/is unban** - Unban a player from your island.\\
+✅ **/is unban** - Unban a player from your island.
 
 ***
 
@@ -52,19 +52,18 @@ Everything you can do with your island is controlled through the `/is` command. 
 
 ✅ **/is settings** - Open the island settings menu.\
 ✅ **/is rename** - Change your island's name.\
-✅ **/is description** - Set your island's description.\
 ✅ **/is open** - Open your island to visitors.\
 ✅ **/is close** - Close your island to visitors.\
 ✅ **/is lock** - Lock your island (same as close).\
 ✅ **/is toggle border** - Toggle your island border visibility.\
 ✅ **/is biome** - Open the biome selection menu.\
-✅ **/is chat** - Toggle island team chat.\\
+✅ **/is teamchat** - Toggle island team chat.
 
 ***
 
 ### **Flight and Movement**
 
-✅ **/is fly** - Toggle flight on your island (requires Oracle rank or higher).\\
+✅ **/is fly** - Toggle flight on your island (requires Oracle rank or higher).
 
 ***
 
@@ -72,9 +71,9 @@ Everything you can do with your island is controlled through the `/is` command. 
 
 ✅ **/is bank** - Open the island bank menu.\
 ✅ **/is top** - View the top islands by level.\
-✅ **/is level** - Check your island's level.\
-✅ **/is worth** - Check your island's worth.\
-✅ **/is rate** - Rate another player's island.\\
+✅ **/is level** - Recalculate your island's level and worth.\
+✅ **/is show** - Check your island's level, worth and other stats.\
+✅ **/is rate** - Rate another player's island.
 
 ***
 
@@ -82,16 +81,16 @@ Everything you can do with your island is controlled through the `/is` command. 
 
 ✅ **/is upgrade** - Open the island upgrades menu.\
 ✅ **/is missions** - View your island missions.\
-✅ **/is panel** - Open the island control panel.\\
+✅ **/is panel** - Open the island control panel.
 
 ***
 
 ### **Danger Zone**
 
-⭐ These commands are permanent. Be careful.\\
+⭐ These commands are permanent. Be careful.
 
 ✅ **/is disband** - Delete your island permanently.\
-✅ **/is reset** - Reset your island back to its starting state.\\
+✅ **/is reset** - Same as /is disband. This deletes your island.
 
 ***
 
@@ -99,4 +98,4 @@ Everything you can do with your island is controlled through the `/is` command. 
 
 ⭐ Use **/is settings** to control exactly what visitors and each team role can do.\
 ⭐ Set warps for your farm, shop, and other key areas so members can get around fast.\
-⭐ Your island level goes up as you build and add valuable blocks. Check **/is top** to see how you rank.\\
+⭐ Your island level goes up as you build and add valuable blocks. Check **/is top** to see how you rank.

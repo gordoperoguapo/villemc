@@ -15,7 +15,7 @@ The Pit is Skyville's combat zone. It is where envoy crates land, nightmare mobs
 ### **Getting There**
 
 * ✅ **/pit** - Teleport to The Pit.
-* ✅ **/the pit** - Same thing, whichever you remember.
+* ✅ **/thepit** - Same thing, whichever you remember.
 
 ***
 

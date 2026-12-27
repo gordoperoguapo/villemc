@@ -23,7 +23,7 @@ Type **/is create** and pick your starting island. You get three choices:
 * ✅ **Desert** - Sand and cactus theme. Different resource mix.
 * ✅ **Mycelium** - Mushroom island. Unique blocks from the start.
 
-Your island starts small (20 blocks in each direction from center). A glowing border shows your boundary. Toggle it with **/is toggle border**.
+Your island starts small (25 blocks in each direction from center). A glowing border shows your boundary. Toggle it with **/is toggle border**.
 
 Island names can be 3 to 16 characters and support color codes. Your name shows up on the island leaderboard.
 
@@ -66,7 +66,7 @@ See the full list of all 67 missions: [Island Missions](https://ss-organization-
 
 Type **/is upgrades** to spend money on permanent island improvements. There are 12 upgrade tracks:
 
-* ⭐ **Island Size** - Grow from 20 radius all the way to 125 radius. Costs $30K, $80K, $150K per tier.
+* ⭐ **Island Size** - Grow from 25 radius all the way to 125 radius. Costs $30K, $80K, $150K per tier.
 * ⭐ **Generator** - Improve your cobblestone generator with better ores. Costs $25K, $75K, $150K, $500K. See the Generator section below for what each tier adds.
 * ⭐ **Team Members** - Raise your team cap from 4 to 8, 16, then 32. Costs $100K, $300K, $500K.
 * ⭐ **Crop Growth** - Speed up farming from x1 to x4. Costs $100K, $500K, $1M.
@@ -85,10 +85,10 @@ Type **/is upgrades** to spend money on permanent island improvements. There are
 
 Your generator starts simple: mostly stone, some coal ore, and a rare whisper of iridium. The starter mix is 95.9% stone, 4% coal ore, and 0.1% iridium ore. Upgrade it to unlock better ores:
 
-* ✅ **Upgrade 1** ($25K) - Adds Iron Ore at 3%. Iridium rises to 0.5%.
-* ✅ **Upgrade 2** ($75K) - Adds Lapis at 4%, Redstone Ore at 3%, Gold Ore at 2%, and Diamond Ore at 1%. Iridium rises to 1%.
-* ✅ **Upgrade 3** ($150K) - Adds Emerald Ore at 1%. Redstone climbs to 6% and iridium rises to 2%.
-* ✅ **Upgrade 4** (max, $500K) - Adds Ancient Debris at 1%. Redstone climbs to 9% and iridium rises to 5%.
+* ✅ **Upgrade 1** ($25K) - Adds Iron Ore at 3%. Iridium rises to 0.2%.
+* ✅ **Upgrade 2** ($75K) - Adds Lapis at 4%, Redstone Ore at 3%, Gold Ore at 2%, and Diamond Ore at 1%. Iridium rises to 0.4%.
+* ✅ **Upgrade 3** ($150K) - Adds Emerald Ore at 1%. Redstone climbs to 6% and iridium rises to 0.8%.
+* ✅ **Upgrade 4** (max, $500K) - Adds Ancient Debris at 1%. Redstone climbs to 9% and iridium rises to 1.5%.
 
 The first two upgrades are free: the **First Dig** and **Iron Age** missions in Getting Started grant them.
 
@@ -118,13 +118,13 @@ Basic blocks like cobblestone and dirt are only worth 1 to 2, so the real climb 
 Minions are worker helpers you place on your island. They farm, mine, chop, fish, fight, or sell for you automatically.
 
 * ✅ **8 types:** Miner, Slayer, Collector, Feeder, Farmer, Fisher, Lumberjack, Seller
-* ✅ **Limit:** 3 minions per player by default (ranks can place more)
+* ✅ **Limit:** 3 minions per player
 * ✅ Link them to a chest within 30 blocks and they deposit what they collect
 * ✅ The **Seller** minion automatically sells items for cash
 
 Two things to know: minions **do not work while you are offline**, and they are disabled in the End dimension.
 
-There is also a Minion Crate with upgrades to make them stronger.
+The Minion Crate gives minion cores and fuel.
 
 ***
 
@@ -133,7 +133,7 @@ There is also a Minion Crate with upgrades to make them stronger.
 * ⭐ **Shop** (/shop) - Buy and sell through the GUI shop. Sell prices are 25% of buy prices. Big sellers: Netherite Block $562.50, Emerald Block $225, Diamond Block $112.50, Gold Block $56.25.
 * ⭐ **Sell All** (/sellall) - Instantly sells everything sellable in your inventory.
 * ⭐ **Sell Wands** - Right-click a chest with a sell wand to sell everything inside at once. Tier I and Tier II available.
-* ⭐ **Player Market** (/market) - Buy and sell with other players.
+* ⭐ **Market** (/market) - Trade iridium with shopkeepers for blocks, keys and rare items.
 * ⭐ **Auction House** (/ah) - List items for auction.
 * ⭐ **Missions** - Direct cash payouts. A full clear of all 67 missions pays $2,131,250.
 * ⭐ **Pay** (/pay) - Send money to other players. Check the richest with /baltop.
@@ -146,9 +146,9 @@ There is also a credits currency called **vbits** (/vbits) shared across the who
 
 Skyville has a custom dragon arena separate from island End dimensions.
 
-Type **/ender** to reach the End area, or **/dragon** to go straight to the arena. When the dragon is summoned, everyone on the server gets notified. You have **5 minutes** to bring it down.
+Type **/ender** to go there. Whoever lands the killing blow on the dragon gets a **Dragon Key**, up to one per hour.
 
-This is a damage race. The player who deals the **most damage** wins **3 Reward Keys**, announced server-wide. Bring your best gear.
+Staff can also summon an event dragon, announced server-wide. You have **5 minutes** to bring it down, and the player who deals the **most damage** wins **3 Reward Keys**. Bring your best gear.
 
 ***
 
@@ -158,10 +158,10 @@ Four store ranks, each stacking on the last:
 
 * ✅ **Adept** - Anvil, condense, disposal, ender chest, feed, recipe lookup, colored nicknames, 10 personal vaults, Adept kit.
 * ✅ **Sage** - Back, heal, repair, personal time and weather, stonecutter, loom, nearby player check, 15 personal vaults, Sage kit.
-* ✅ **Oracle** - **Island flight** (/is fly), island settings access, sit and bellyflop, 35 personal vaults, Oracle kit.
+* ✅ **Oracle** - **Island flight** (/is fly), sit and bellyflop, 35 personal vaults, Oracle kit.
 * ✅ **Luminary** - **God mode** (/god), see other players' inventories, 50 personal vaults, Luminary kit.
 
-Everyone gets **/fly** as a shortcut for island flight.
+**/fly** is a shortcut for /is fly.
 
 **Mission ranks (free, earned in game)**
 
@@ -177,7 +177,7 @@ These ranks are earned by playing the Getting Started missions, never bought.
 
 * ⭐ **/is** - Main island menu
 * ⭐ **/is home** - Teleport to your island
-* ⭐ **/is fly** - Toggle flight on your island
+* ⭐ **/is fly** - Toggle flight on your island (Oracle rank or higher)
 * ⭐ **/is missions** - Mission menu
 * ⭐ **/is upgrades** - Upgrade menu
 * ⭐ **/is top** - Island leaderboard
@@ -189,13 +189,12 @@ These ranks are earned by playing the Getting Started missions, never bought.
 * ⭐ **/shop** - Buy and sell
 * ⭐ **/sellall** - Sell everything in your inventory
 * ⭐ **/ah** - Auction house
-* ⭐ **/market** - Player market
+* ⭐ **/market** - Market shopkeepers
 * ⭐ **/kits** - Kit menu
 * ⭐ **/crates** - Crate menu
 * ⭐ **/pv** - Personal vaults
-* ⭐ **/craft** - Portable crafting table
-* ⭐ **/ender** - End arena
-* ⭐ **/dragon** - Dragon arena
+* ⭐ **/craft** - Portable crafting table (Adept rank or higher)
+* ⭐ **/ender** - Dragon arena
 * ⭐ **/vbits** - Check your credits
 
 ***

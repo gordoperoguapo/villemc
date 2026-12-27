@@ -57,7 +57,7 @@ The Miner chapter opens after Iron Age, the third Getting Started mission. All 1
 * **Miner VII** - Emeralds, the rarest standard ore in the generator.
 * **Miner VIII** - Gold ore from the generator.
 * **Miner IX** - Pure volume: 5,000 stone from the generator.
-* **Miner X** - Redstone, which only generates on a maxed out generator.
+* **Miner X** - Redstone, which needs generator Upgrade 2 or higher.
 * **Miner XI** - Iridium, the purple ore in your generator.
 * **Miner XII** - Ancient debris, the last block the generator can make.
 
