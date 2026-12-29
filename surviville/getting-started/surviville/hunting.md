@@ -53,6 +53,17 @@ All of these count toward your /huntingtop total.
 
 ***
 
+### Head Trophies
+
+Every animal has a 5% chance to drop its head when the final hit is an arrow. Heads are trophies you can hang on a wall in your base.
+
+✅ Land the last hit with a bow. Weakening the animal with another weapon first is fine.\
+✅ Every animal in this guide has its own trophy, so there is a full set to collect.\
+✅ Crabs and Fireflies are mounted whole instead of just the head.\
+✅ Trophies only go on walls. Break one to pick it back up.
+
+***
+
 ### Hunting Tips
 
 ✅ Bring a bow. Wildlife reward a bonus crate key on bow kills only so ranged combat pays off.\
