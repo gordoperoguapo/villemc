@@ -1,5 +1,5 @@
 ---
-description: How to claim mark your home on VilleMC (survival)
+description: How to set homes on VilleMC (survival)
 icon: house-chimney-user
 ---
 

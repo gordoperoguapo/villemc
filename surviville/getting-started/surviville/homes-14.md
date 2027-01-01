@@ -21,13 +21,13 @@ Envoys run automatically every hour and a countdown warning appears at 30 minute
 
 ### Crate Tiers
 
-There are three tiers of envoy crate. Each event spawns a mix of all three. Rarer tiers spawn less frequently but have better rewards. You can tell which tier a crate is by its block type and the hologram floating above it.
+There are three tiers of envoy crate. Each event spawns a mix of all three. Rarer tiers spawn less frequently but have better rewards. Each crate can give any of the rewards on its list. You can tell which tier a crate is by its block type and the hologram floating above it.
 
 #### Basic Crate
 
 The most common crate. Appears as a **Chest**. Spawn chance: 85%.
 
-✅ $100 Cash\
+✅ $1,000 Cash\
 ✅ 100x Claim Blocks\
 ✅ 1x Reward Crate Key\
 ✅ 0.10x vbits
@@ -38,11 +38,11 @@ The most common crate. Appears as a **Chest**. Spawn chance: 85%.
 
 Uncommon. Appears as an **Ender Chest**. Spawn chance: 25%.
 
-✅ $500 Cash\
+✅ $5,000 Cash\
 ✅ 500x Claim Blocks\
 ✅ 3x Reward Crate Keys\
 ✅ 1x Rare Crate Key\
-✅ 0.25x vbits
+✅ 0.25x vbits (rare)
 
 ***
 
@@ -50,11 +50,11 @@ Uncommon. Appears as an **Ender Chest**. Spawn chance: 25%.
 
 Rare. Appears as an **Enchanting Table**. Spawn chance: 10%.
 
-✅ $1,000 Cash\
+✅ $10,000 Cash\
 ✅ 2,000x Claim Blocks\
 ✅ 5x Reward Crate Keys\
 ✅ 1x Cosmetic Crate Key\
-✅ 0.5x vbits
+✅ 0.5x vbits (rare)
 
 ***
 

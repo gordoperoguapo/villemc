@@ -5,128 +5,314 @@ icon: fishing-rod
 
 # Fishing
 
-## Custom Fishing
-
-Fishing on Surviville is not your average Minecraft fishing experience. Every catch involves a skill-based minigame, fish come in different quality tiers, and the rod you use and where you fish both affect what you reel in. Whether you are fishing casually or grinding for coins, there is a lot to know.\
-<br>
+Every custom fish starts a minigame, and better fish are harder to land. What you catch depends on your rod and where you fish. Open `/fishing` for the Fishing Shop, the Fish Market and the leaderboard.
 
 <figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
-### Getting Started
+## Getting Started
 
-1. Grab a rod from /shop under the Fishing category.
-2. Head to any body of water, lava, or a cave.
-3. Cast your line and wait for a bite.
-4. Complete the minigame to reel in your catch.
-5. Sell your fish with /sellfish.
+Fishing is a skill here. Every custom fish starts a minigame, and better fish are harder to land.
 
-Fish come in three quality tiers. Normal fish sell at base price, Silver★ fish sell for 1.5x, and Gold★★ fish sell for 2.5x. Higher quality fish always trigger harder versions of the minigame so better gear helps.
+1. Buy a rod from `/fishing`, in the Fishing Shop. The **Beginner's Rod** is $500.
+2. Hold bait in your off hand if you have some. It is optional.
+3. Cast into water and wait for a bite.
+4. Reel in to start the minigame, then win it to land the fish.
+5. Sell your catch with `/sellfish`.
 
-Use /fishingbag to store your catches and gear, and /sellfish to open the Fish Market and sell everything at once.
+### Fish quality
 
-***
+Fish come in Normal, Silver★ and Gold★★. Star fish are bigger, sell for more and give harder minigames.
 
-### Where to Fish
+### Good to know
 
-Location determines what you catch and which minigame you play.
-
-**River / Freshwater** - Goldfish, Perch, Mullet, Carp, Catfish, Woodskip, and Sturgeon. Also Rainbow Fish and occasional junk. Minigame: Click Bar.\
-**Ocean / Saltwater** - Tuna, Pike, Sardine, Octopus, Sunfish, Red Snapper, and Jellyfish. Also Apple Crate, Carrot Crate, and Kelp. Minigame: Tension Bar.\
-**Swamp** - Special swamp fish with a bonus loot table. Minigame: Click Bar.\
-**Underground (Y: -64 to 0)** - Cave fish available as bonus catches.\
-**Lava (Bone Rod required)** - Overworld lava gives Cobblestone, Stone, Obsidian, and Diamond. Nether lava gives Netherrack, Gold, Magma Cubes, and lava fish. Fishing at night with a Bone Rod can attract Skeletons, and Wither Skeletons in the Nether. Minigame: Hold Game.
+* A plain Minecraft rod works too, but bites take 1.5x as long.
+* Size matters. A bigger fish of the same kind always sells for more.
+* Catches also give XP. Sturgeon give the most.
 
 ***
 
-### Fishing Rods
+## Where to Fish
 
-All rods are available in /shop under Fishing.
+Where your hook lands decides what you can catch and which minigame you play.
 
-✅ **Beginner's Rod** (64 uses) - Longer wait time and an easier minigame. Great for new players.\
-✅ **Silver Rod** (96 uses) - Adds +8 Silver★ group weight per cast.\
-✅ **Golden Rod** (80 uses) - Adds +3 Gold★★ group weight per cast.\
-✅ **Star Rod** (128 uses) - Adds +15 seconds of minigame time.\
-✅ **Bone Rod** (32 uses) - Required to fish in lava. Attracts Skeletons at night and Wither Skeletons in the Nether.\
-✅ **Magical Rod** (16 uses) - Catches enchantment books only. Requires Book bait and 30 EXP levels. Consumes 1 EXP level per cast.\
-✅ **Master's Rod** (128 uses) - Faster bites and a harder minigame. Adds +5 Silver★ and +3 Gold★★ weight. The endgame rod.
+### Fresh water
 
-***
+Any water outside an ocean biome.
 
-### Bait
+* Goldfish, Perch, Mullet, Carp, Catfish
+* The rare Rainbow Fish
+* Minigame: Click Bar
 
-All bait is available in /shop under Fishing.
+### Swamp
 
-✅ **Simple Lures** - Reduces minigame difficulty by 10. Best for players who struggle with the minigame.\
-✅ **Magnetic Lures** - Bites come 0.9x faster and adds +2 seconds of minigame time.\
-✅ **Wild Lures** - Increases difficulty by 20 and reduces minigame time by 2 seconds, but applies a 1.5x size multiplier to catches. High risk, high reward.\
-✅ **Book** (vanilla item) - Required bait for the Magical Rod only. Has no effect on any other rod.
+Swamps and mangrove swamps have all the freshwater fish, plus **Woodskip**. It lives nowhere else.
 
-***
+### Deep underground
 
-### Minigames
+Fresh water at **Y 0 or lower**, down to Y -64. This adds **Sturgeon**, the most valuable fish in the game, on top of the freshwater fish. With a basic rod about 1 catch in 19 is a Sturgeon.
 
-The minigame you play depends on where you are fishing.
+### Ocean
 
-🎣 **Click Bar** (River / Freshwater) - A marker moves across a bar. Click at the right moment to land it in the highlighted zone. Gold★★ fish use the hardest variant.\
-🎣 **Tension Bar** (Ocean / Saltwater) - Hold your mouse to build tension. Do not let it go too high or too low. Gold★★ fish use the hardest variant.\
-🎣 **Hold Game** (Lava) - Hold a key for the required duration. Gold★★ fish are significantly harder.
+Any ocean biome.
 
-Use Simple Lures to lower difficulty or the Star Rod to get more time to react.
+* Tuna, Pike, Sardine, Octopus, Sunfish, Red Snapper
+* Apple Crates, Carrot Crates and Kelp
+* Very little junk
+* Minigame: Tension Bar
 
-***
+### Lava (Bone Rod only)
 
-### Hooks and Enchantments
-
-✅ **Delicate Hook** (16 uses) - Adds +1 Silver★ and +1 Gold★★ group weight. Attach it to your rod. Remaining uses are shown in the rod's lore.\
-✅ **Luck of the Sea I** - Adds +2 Silver★ and +1 Gold★★.\
-✅ **Luck of the Sea II** - Adds +4 Silver★ and +2 Gold★★.\
-✅ **Luck of the Sea III** - Adds +6 Silver★ and +3 Gold★★.\
-✅ **Lure I / II / III** - Reduces wait time when fishing in lava or the void by 80 / 160 / 240 ticks.
-
-For maximum Gold★★ odds, stack Luck of the Sea III on a Golden Rod with a Delicate Hook attached.
+* Overworld: Cobblestone, Stone, Flint, Obsidian and sometimes a Diamond
+* Nether: **Void Salmon**, Gold, Obsidian, Netherrack and Magma Cubes
+* Wither Skeletons can come up from any lava, so wear armor
+* Minigame: Hold Game
 
 ***
 
-### Totems
+## Fish Prices
 
-Build totem structures near your fishing spot to buff everyone in range.
+Prices go from the smallest to the biggest fish of each kind, without the Fisher bonus, as Normal, Silver★ and Gold★★.
 
-⭐ **Double Loot Totem** - Lasts 5 minutes, radius 8 blocks. Doubles all loot caught nearby. Build the structure, then hold a Nautilus Shell and interact to activate it. Consumes the shell on activation.\
-⭐ **Golden Star Totem** - Lasts 2 minutes, radius 10 blocks. Adds +15 Gold★★ weight for all nearby anglers. Build the structure, then hold a Gold Ingot and interact to activate it. Consumes the ingot on activation.
+### Fresh water
 
-Active totem time is shown in your action bar. Combine totems with quality rods for the best possible Gold★★ sessions.
+* **Goldfish**: $226-233, Silver★ $267-276, Gold★★ $341-371
+* **Perch**: $75-138, Silver★ $120-201, Gold★★ $210-381
+* **Mullet**: $65-74, Silver★ $108-131, Gold★★ $195-240
+* **Carp**: $72-144, Silver★ $128-209, Gold★★ $214-353
+* **Catfish**: $97-146, Silver★ $108-227, Gold★★ $312-510
+* **Rainbow Fish**: always $300
+
+### Swamp
+
+* **Woodskip**: $51-78, Silver★ $104-186, Gold★★ $209-319
+
+### Deep underground
+
+* **Sturgeon**: $630-750, Silver★ $900-1,200, Gold★★ $1,350-1,800
+
+### Ocean
+
+* **Tuna**: $117-180, Silver★ $204-330, Gold★★ $408-639
+* **Pike**: $113-158, Silver★ $165-233, Gold★★ $218-285
+* **Sardine**: $40-81, Silver★ $80-121, Gold★★ $116-188
+* **Octopus**: $157-176, Silver★ $176-229, Gold★★ $84-480
+* **Sunfish**: $53-111, Silver★ $131-180, Gold★★ $195-303
+* **Red Snapper**: $37-58, Silver★ $51-113, Gold★★ $92-154
+
+Silver★ Red Snapper come 7 to 9 at a time, so one catch is worth a lot more than it looks.
+
+### Nether lava
+
+* **Void Salmon**: $118-132, Silver★ $228-259, Gold★★ $408-462
+
+### Everything else
+
+Regular Cod, Salmon, Pufferfish and Tropical Fish sell for $30 each.
 
 ***
 
-### Selling Your Catch
+## Fishing Rods
 
-Use /sellfish to open the Fish Market GUI. Place fish in the slots and click Sell, or use Sell All to clear your inventory and fishing bag at once.
+**Beginner's Rod** ($500, 64 uses)
 
-Sell prices follow the formula: Price = Base + (Bonus x Size). Bigger fish are worth more coins, and Gold★★ fish have higher base and bonus values than normal.
+* Easier minigames, but bites take 1.5x as long.
 
-There is a daily earning cap of $10,000. Once you hit it the market will deny further sales until the daily reset.
+**Silver Rod** ($8,000, 96 uses)
+
+* A much better chance of Silver★ fish.
+
+**Golden Rod** ($12,000, 80 uses)
+
+* A better chance of Gold★★ fish.
+
+**Star Rod** ($15,000, 128 uses)
+
+* 15 extra seconds in every minigame.
+
+**Bone Rod** ($25,000, 32 uses)
+
+* The only rod that can fish in lava.
+* Pulls up Skeletons from water at night, and Wither Skeletons from lava at any time.
+
+**Magical Rod** ($40,000, 16 uses)
+
+* Catches enchanted books. Hold a normal **Book** as bait.
+* Needs 30 XP levels and uses 1 level per cast.
+* Bites take 2.5x as long.
+
+**Master's Rod** ($75,000, 128 uses)
+
+* Slightly faster bites and more Silver★ and Gold★★ fish.
+* Harder minigames.
+
+### Which one should I buy?
+
+Start with the Beginner's Rod. Move to the Silver Rod once you win most minigames, then save for the Master's Rod. If you keep running out of time, get the Star Rod.
 
 ***
 
-### Fishing Competition
+## Bait
 
-Weekend fishing tournaments run on Saturday and Sunday with rounds at 9:30, 14:30, and 20:00. Each round lasts 5 minutes and requires at least 2 players to start. The goal is simple: catch the most fish during the round.
+Hold bait in your off hand when you cast. Each cast uses one.
 
-🥇 1st Place - $200\
-🥈 2nd Place - $100\
-🥉 3rd Place - $100\
-Participation - $10
+**Simple Lures** ($150)
 
-During competition weekends bite time is 15% faster across the board, so it is a great time to grind.
+* Easier minigames. Good for learning, and for Gold★★ fish.
+
+**Magnetic Lures** ($400)
+
+* Bites come 10% sooner, and you get 2 extra seconds in the minigame.
+
+**Wild Lures** ($600)
+
+* Fish are up to 1.5x bigger, so they sell for more.
+* Much harder minigames, with 2 seconds less.
+* A fish can't grow past the normal maximum size for its kind.
+
+**Book** (a normal Minecraft book)
+
+* Only works with the Magical Rod.
 
 ***
 
-### Tips and Good to Know
+## Minigames
 
-⭐ Higher quality fish always trigger harder minigames so investing in a better rod makes a real difference.\
-⭐ Your fishing bag stores rods, bait, hooks, and catches. Sell All empties your bag too.\
-⭐ Totems stack with rod bonuses so activate one before a competition round for maximum output.\
-⭐ The Magical Rod only works with Book bait and drains EXP per cast so keep your levels up.\
-⭐ Gold★★ fish are worth 2.5x base price and are significantly harder to reel in.
+### Click Bar (fresh water)
+
+A pointer slides along a colored bar. Click when it is on the best part.
+
+* Near the best part you still have a chance. Far from it you always lose the fish.
+* Watch the pointer go across once before you click.
+* **Rainbow Fish** show a color name. Click when the pointer is on that color.
+
+### Tension Bar (ocean)
+
+Hold **Sneak** to pull the fish in.
+
+* When the fish struggles, tension rises twice as fast. Let go.
+* Pull again once it calms down.
+* If the tension reaches the top, the line snaps.
+
+### Hold Game (lava)
+
+Tap and hold **Sneak** to keep the pointer inside the moving area.
+
+* Stay inside for 3 to 5 seconds, several times in a row.
+* Short taps are easier to control than long holds.
+
+### Making it easier
+
+* Most minigames give you 30 seconds. The Star Rod adds 15.
+* Simple Lures and the Beginner's Rod both lower the difficulty.
+* Silver★ fish are harder than Normal, and Gold★★ fish are the hardest.
+
+***
+
+## Hooks and Enchantments
+
+### Delicate Hook ($3,000)
+
+* A slightly better chance of Silver★ and Gold★★ fish.
+* Lasts 16 uses. The rod shows how many are left.
+* To attach it, pick it up in your inventory and click your rod with it.
+
+### Luck of the Sea
+
+More star fish at every level. Level III adds almost as many Silver★ as the Silver Rod, and as many Gold★★ as the Golden Rod.
+
+### Lure
+
+In water it works as normal. In lava, each level cuts the wait by 4 seconds.
+
+### Fish Finder ($25,000)
+
+Right-click with it to see which fish live in the water around you.
+
+### Best setup for Gold
+
+Golden or Master's Rod, Luck of the Sea III, a Delicate Hook and Simple Lures.
+
+***
+
+## Totems
+
+Build the totem, then right-click it with the right item. That uses up one item.
+
+### Double Loot Totem
+
+Everyone within 8 blocks gets double loot for **5 minutes**.
+
+Build it from the ground up:
+
+1. An Anvil
+2. Any upright log or pillar block
+3. Crying Obsidian
+4. An Observer facing sideways, with an upside-down stair on its left and right. The tall side of each stair touches the Observer.
+
+Right-click the **Crying Obsidian** with a **Nautilus Shell**.
+
+### Golden Star Totem
+
+Everyone within 10 blocks gets far more Gold★★ fish for **2 minutes**. In fresh water, about 1 catch in 4 is Gold★★.
+
+Build it from the ground up:
+
+1. 5 Gold Blocks in a plus shape
+2. A Gold Block on the middle one
+3. A Lightning Rod
+4. A Daylight Detector
+
+Right-click the **Daylight Detector** with a **Gold Ingot**.
+
+Two different totems work together. Two of the same kind do not.
+
+***
+
+## Selling Your Catch
+
+1. Open the Fish Market with `/sellfish`.
+2. Put your fish in the empty slots.
+3. Click the Iron Block to sell. It shows what you will earn first.
+
+### What sets the price
+
+* The kind of fish and its star quality.
+* Its size. Every extra centimeter adds money.
+* Your path. **Fisher** raises every price, from 1.1x at level 1 to 2x at level 10. Pick it in `/paths`.
+
+### Good to know
+
+* There is no daily limit.
+* Take fish out of shulker boxes and bundles before you sell them.
+
+***
+
+## Fishing Competition
+
+Every **Saturday and Sunday** at **9:30, 14:30 and 20:00** (server time).
+
+* Each round lasts **5 minutes**.
+* At least 2 players must be online.
+* Whoever catches the **most fish** wins. Size and quality do not count.
+* Just start fishing to join.
+* Bites come 15% sooner during a round.
+* There are prizes for the top 3, and $10 for everyone who takes part.
+
+### How to win
+
+* Use Magnetic Lures for faster bites.
+* Avoid Wild Lures. Losing a fish costs you more than a small one.
+* Stand near a Double Loot Totem if someone has one running.
+
+***
+
+## Tips and Good to Know
+
+1. Fish **deep underground**. A Normal Sturgeon sells for $630-750, and a Gold★★ one for $1,350-1,800.
+2. Use the **Silver Rod** or **Master's Rod** there. About 1 catch in 14 is a Sturgeon, instead of 1 in 19.
+3. In the ocean, hope for Silver★ **Red Snapper**. You get 7 to 9 in one catch.
+4. Use **Simple Lures** if you lose Gold★★ fish often. A fish that gets away pays nothing.
+5. Use **Wild Lures** only once you win nearly every minigame.
+6. Run both totems at once and fish with friends, so everyone gets the boost.

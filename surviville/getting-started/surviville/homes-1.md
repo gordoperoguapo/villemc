@@ -26,7 +26,10 @@ Creating a shop is free. A new shop starts out selling. Buy shops work the other
 
 Look at your shop and use:
 
-✅ `/quickshop sell` - Switch your shop to selling mode ✅ `/quickshop buy` - Switch your shop to buying mode ✅ `/quickshop price <price>` - Change the price per item ✅ `/quickshop remove` - Remove the shop
+✅ `/quickshop sell` - Switch your shop to selling mode\
+✅ `/quickshop buy` - Switch your shop to buying mode\
+✅ `/quickshop price <price>` - Change the price per item\
+✅ `/quickshop remove` - Remove the shop
 
 You can also right-click the shop's sign to open the control panel, where you can change the price, switch modes, or remove the shop. Right-click the container itself to open it and restock.
 
@@ -50,4 +53,7 @@ A 5% tax applies to shop trades, paid by the player using the shop.
 
 ### Tips and Good to Know
 
-⭐ Prices are per single item, so price carefully before you stock up ⭐ A selling shop stops selling when the container runs out of stock ⭐ A buying shop stops buying when the container is full or the owner's balance runs out ⭐ Only the shop owner can open the shop container
+⭐ Prices are per single item, so price carefully before you stock up\
+⭐ A selling shop stops selling when the container runs out of stock\
+⭐ A buying shop stops buying when the container is full or the owner's balance runs out\
+⭐ Only the shop owner can open the shop container

@@ -1,5 +1,6 @@
 ---
 description: How to use VilleMC (survival)'s duel system
+hidden: true
 icon: shield-keyhole
 ---
 

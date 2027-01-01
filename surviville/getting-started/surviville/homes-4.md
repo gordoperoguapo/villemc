@@ -43,7 +43,7 @@ Enchantments are sorted into six tiers from common to incredibly rare. Higher ti
 4. Each application has a success and destroy chance shown on the book. Higher tier enchantments are harder to apply.
 5. If an application fails the book is consumed. If it destroys, both the book and enchantment slot may be lost.
 
-Items can hold up to 9 enchantment slots by default, expandable to 13 with Slot Increasers.
+Items can hold up to 3 enchantments by default, expandable to 13 with Slot Increasers.
 
 ***
 
@@ -80,8 +80,6 @@ With over 180 enchantments available there is far too much to list everything he
 **Elytra** - Momentum, Rush, Slingshot, Reinforced, Judgement.
 
 For the full list of every enchantment and what it does, visit the complete enchantment reference here: [https://ae.advancedplugins.net/enchantments/list-of-enchantments/default-enchants-200+](https://ae.advancedplugins.net/enchantments/list-of-enchantments/default-enchants-200+)
-
-You can also use `/ae info <enchantment>` in game to look up any specific enchantment.
 
 ***
 

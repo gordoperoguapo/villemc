@@ -5,11 +5,9 @@ icon: screwdriver-wrench
 
 # Build Limits
 
-
-
 ### Redstone & Utility Block Limits
 
-To maintain server performance, VilleMC enforces placement limits on certain blocks per claim. Once a limit is reached, you won't be able to place any more of that block until some are removed.
+To maintain server performance, VilleMC enforces placement limits on certain blocks per chunk. Once a limit is reached, you won't be able to place any more of that block until some are removed.
 
 #### Limits
 
@@ -32,12 +30,10 @@ To maintain server performance, VilleMC enforces placement limits on certain blo
 | Beacon        | 4     |
 | Pot           | 50    |
 
-
-
 ***
 
 ### Tips and Good to Know
 
 ⭐ Large automatic farms should be designed with these caps in mind to avoid interruptions\
 ⭐ If you need more storage, consider using **Barrels** - they are not limited.\
-⭐ These limits apply **per claim**, not per player.<br>
+⭐ These limits apply **per chunk**, not per claim or per player. Press F3 + G to see chunk borders.

@@ -14,12 +14,12 @@ Kits give you a head start with gear, tools, and supplies. Open the kit menu wit
 
 ***
 
-#### Claiming Kit
+#### Claim Kit
 
 Free for all players. Everything you need to start claiming land.
 
-**Contents:** Golden Shovel, Stick\
-**Cooldown:** 3 hours\
+**Contents:** Golden Shovel, Blaze Rod\
+**Cooldown:** 1 hour\
 **Requires:** No rank\
 <br>
 
@@ -102,7 +102,7 @@ Netherite Shovel\
 Netherite Axe\
 All armor pieces feature the Silence trim in Redstone.
 
-**Cooldown:** 3 hours\
+**Cooldown:** 24 hours\
 **Requires:** Mythic rank\
 <br>
 
@@ -145,5 +145,5 @@ All armor pieces feature the Sentry trim in Amethyst.
 ⭐ Right-click any kit in the menu to preview its contents before claiming.\
 ⭐ Kits respect your inventory space so make sure you have room before claiming a large kit.\
 ⭐ Each kit has its own independent cooldown so you can claim multiple kits at the same time if you are eligible for them.\
-⭐ The Player and Claiming kits are available to everyone regardless of rank so claim them regularly.\
+⭐ The Player and Claim kits are available to everyone regardless of rank so claim them regularly.\
 ⭐ Higher rank kits like Eternal have longer cooldowns but the quality of the gear makes them well worth waiting for.<br>

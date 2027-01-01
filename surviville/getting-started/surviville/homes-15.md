@@ -13,7 +13,7 @@ Crates are a way to earn exclusive rewards ranging from in-game currency and use
 
 ### How It Works
 
-Each crate requires its matching key to open. Walk up to a crate at spawn and right-click it with the key in your hand. A spinning preview animation plays showing the possible rewards before landing on your result. You can also preview what a crate contains before opening by right-clicking without a key.\
+Each crate requires its matching key to open. Use `/crates` to get to the crates, then walk up to one and right-click it with the key in your hand. A spinning preview animation plays showing the possible rewards before landing on your result. You can also preview what a crate contains before opening by right-clicking without a key.\
 \
 ![](<../../.gitbook/assets/image (17).png>) ![](<../../.gitbook/assets/image (18).png>)
 
@@ -36,21 +36,17 @@ The entry-level crate with a solid mix of useful everyday rewards.
 ✅ Simple Enchantment Book\
 ✅ Rare Crate Key\
 ✅ Ultra Rare Crate Key\
-✅ Cosmetic Crate Key\
-✅ Rune Crate Key
+✅ Cosmetic Crate Key
 
 ***
 
 #### Rare Crate
 
-A solid upgrade from the Reward Crate with bigger currency, enchantment tools, and utility items.
+A solid upgrade from the Reward Crate with bigger currency, better enchantment books, and utility items.
 
 ✅ $1,000 Cash\
 ✅ 800x Claim Blocks\
 ✅ 0.25x vbits\
-✅ 32x Experience Bottles\
-✅ Black Scroll (removes a random enchant)\
-✅ White Scroll (prevent enchantment item destruction)\
 ✅ Unique Enchantment Book (Right Click)\
 ✅ Elite Enchantment Book (Right Click)\
 ✅ Mob Snatcher (Reusable)\
@@ -60,17 +56,21 @@ A solid upgrade from the Reward Crate with bigger currency, enchantment tools, a
 
 #### Ultra Rare Crate
 
-Serious rewards including powerful weapons, top-tier enchantment books, and large economy payouts.
+Serious rewards including rare keys, top-tier enchantment books, and large economy payouts.
 
-✅ $10,000 Cash\
+✅ $100,000 Cash\
 ✅ 4,000x Claim Blocks\
 ✅ 1x vbits\
-✅ 64x Experience Bottles\
 ✅ 1x Random Spawner\
+✅ Eternal Rank Note\
+✅ 2x Sell Wand (25 uses)\
+✅ 2x Speed Booster for spawners\
+✅ Starter Booster Pack\
+✅ Cosmetic Crate Key\
+✅ 2x Ultra Rare Crate Keys\
+✅ Harvest Hoe (sells your crops as you harvest them)\
 ✅ Ultimate Enchantment Book (Right Click)\
-✅ Legendary Enchantment Book (Right Click)\
-✅ Ultra Rare Sword (Netherite, Sharpness V, Mending)\
-✅ Ultra Rare Spear (Netherite, Sharpness V, Mending)
+✅ Legendary Enchantment Book (Right Click)
 
 ***
 
@@ -78,7 +78,7 @@ Serious rewards including powerful weapons, top-tier enchantment books, and larg
 
 Packed with purely cosmetic rewards to customize your appearance and base. None of these affect gameplay which means everything here is for style points only.
 
-**Player Glows** - White, Black, Dark Blue, Blue, Dark Aqua, Aqua, Dark Gray, Gray, Dark Red, Red, Gold, Pink, Green, Dark Green, and Yellow. Right-click to redeem and apply your glow color.
+**Player Glows** - White, Black, Dark Blue, Blue, Dark Aqua, Aqua, Dark Gray, Gray, Dark Red, Red, Gold, Pink, Green, Dark Green, Purple, and Yellow. Right-click to redeem and apply your glow color.
 
 **Disguises** - Dog, Axolotl, Panda, Creeper, Warden, and Phantom disguises. Right-click to apply.
 
@@ -86,20 +86,16 @@ Packed with purely cosmetic rewards to customize your appearance and base. None 
 
 ***
 
-#### Rune Crate (Monthly)
+#### Limited Crate
 
-The rarest and most prestigious crate on the server. Each month features a brand new themed set of exclusive custom items that cannot be obtained anywhere else. The current theme, loot pool, and gear set rotate every month so each edition is unique and time limited.
-
-Rune Crate rewards are powerful custom items, exclusive gear sets, and high-value economy payouts. Once the month ends the current set is gone for good.
-
-> 💡 The Rune Crate theme changes monthly. Stock up on keys before the rotation if you are chasing the current set.
+Spawn often has a limited crate with a themed set of gear, cosmetics and big payouts. The set gets swapped out for a new one over time, so right-click the crate without a key to see what's inside right now.
 
 ***
 
 ### Tips and Good to Know
 
 ⭐ You can preview any crate's full loot pool by right-clicking the crate without a key.\
-⭐ Reward Crate keys can drop keys for every higher tier crate so opening them consistently is always worth it.\
+⭐ Reward Crate keys can drop Rare, Ultra Rare and Cosmetic keys so opening them consistently is always worth it.\
 ⭐ Cosmetic rewards are purely visual and do not give any gameplay advantage.\
-⭐ Monthly Crate loot is time limited. Once the month ends the current set is gone for good.\
+⭐ Limited crate loot is only around for a while, so use your keys before the set changes.\
 ⭐ Keys can be earned through voting, weekend events, competitions, in-game contests, and the store at store.villemc.org.

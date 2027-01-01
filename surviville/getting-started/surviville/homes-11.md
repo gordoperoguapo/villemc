@@ -1,5 +1,6 @@
 ---
 description: Jobs info for VilleMC (Survival)
+hidden: true
 icon: linkedin
 ---
 

@@ -27,7 +27,7 @@ If the recipient is offline when you send, the package is held and their courier
 
 **Standard** - The affordable option. Delivery time is based on the distance between you and the recipient. Good for everyday sends when you are not in a rush.
 
-**Express** - Twice as fast as standard and twice as expensive. Use this when you need items to arrive quickly.
+**Express** - Twice as fast as standard, but costs 2.5x as much. Use this when you need items to arrive quickly.
 
 ***
 

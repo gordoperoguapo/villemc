@@ -1,5 +1,5 @@
 ---
-description: How to claim mark your home on VilleMC (survival)
+description: How player vaults work on VilleMC (survival)
 icon: vault
 ---
 

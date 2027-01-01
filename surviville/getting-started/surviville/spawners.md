@@ -7,15 +7,13 @@ icon: table-cells
 
 <figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 
-
-
 Spawners are one of the best passive income sources on Surviville. Place one down and it quietly generates loot and XP over time - no babysitting required. Stack them, upgrade them, and collect everything with a single click.
 
 ***
 
 ### Getting Started
 
-Spawners can be purchased from the Shop using `/shop`. Once you have one, place it down anywhere in your claim. It will immediately start generating loot on its own timer, storing everything inside until you come to collect.
+Spawners can be purchased from the Shop using `/shop`. Once you have one, place it down in your claim. It will immediately start generating loot on its own timer, storing everything inside until you come to collect.
 
 You can place up to **5 spawners** by default with ranks offering higher amounts. Each spawner is a separate placement - stacking multiple of the same type onto one block does not count against your limit.
 
@@ -27,15 +25,19 @@ You can place up to **5 spawners** by default with ranks offering higher amounts
 
 The following spawners are available in the shop. Rarer spawners cost more but generate more valuable loot.
 
-| Spawner  | Shop Price |
-| -------- | ---------- |
-| Zombie   | $1,000     |
-| Skeleton | $1,500     |
-| Creeper  | $2,500     |
-| Witch    | $10,000    |
-| Guardian | $50,000    |
+| Spawner    | Shop Price |
+| ---------- | ---------- |
+| Chicken    | $12,500    |
+| Pig        | $15,000    |
+| Sheep      | $35,000    |
+| Cow        | $55,000    |
+| Spider     | $60,000    |
+| Skeleton   | $65,000    |
+| Creeper    | $85,000    |
+| Enderman   | $150,000   |
+| Iron Golem | $300,000   |
 
-Additional spawner types exist and may be obtainable through other means such as crates or events.
+Other types come from the random spawner in the Ultra Rare Crate.
 
 ***
 
@@ -43,9 +45,21 @@ Additional spawner types exist and may be obtainable through other means such as
 
 Every spawner has **10 upgrade levels**. Higher levels mean faster generation speed, more loot slots, and more XP storage. Upgrading is done directly through the spawner GUI by clicking on the spawner after placing it.
 
-The cost to upgrade scales with the spawner's level - early upgrades are cheap, but higher levels get significantly more expensive. The formula used is `level ^ 5 × 1000`, so plan accordingly before dumping everything into one spawner.
+Upgrade costs are the same for every spawner type:
 
-Here's what changes as you level up a spawner:
+| Upgrade       | Cost     |
+| ------------- | -------- |
+| Level 1 to 2  | $1,000   |
+| Level 2 to 3  | $4,000   |
+| Level 3 to 4  | $9,000   |
+| Level 4 to 5  | $16,000  |
+| Level 5 to 6  | $25,000  |
+| Level 6 to 7  | $36,000  |
+| Level 7 to 8  | $49,000  |
+| Level 8 to 9  | $64,000  |
+| Level 9 to 10 | $250,000 |
+
+Here's what changes as you level up a Skeleton spawner. Some types are faster, like the Iron Golem:
 
 | Level | Speed  | Loot Slots | XP Storage |
 | ----- | ------ | ---------- | ---------- |
@@ -60,8 +74,6 @@ Here's what changes as you level up a spawner:
 | 9     | 10-20s | 135        | 7,000      |
 | 10    | 5-10s  | 180        | 10,000     |
 
-
-
 ***
 
 ### Collecting Loot & XP
@@ -73,13 +85,11 @@ When you click on a placed spawner, you'll open its GUI. From there you can:
 * Upgrade the spawner to the next level
 * Stack additional spawners of the same type onto it
 
-**If you have the perk** you can also right-click on the spawner in your `/myspawners` list to instantly sell all loot and withdraw XP without opening the full GUI.
-
 ***
 
 ### Stacking
 
-Multiple spawners of the same type can be stacked together into a single block. Stacking increases how much loot is generated per cycle, making your setup more compact and powerful. The default stack limit is **20 spawners per block**.
+Multiple spawners of the same type can be stacked together into a single block. Stacking increases how much loot is generated per cycle, making your setup more compact and powerful. The default stack limit is **5 spawners per block**.
 
 To add to an existing stack, simply right-click the placed spawner while holding a spawner of the same type.
 
@@ -112,5 +122,5 @@ Both wands have a limited number of uses displayed on the item, and work on all 
 
 ⭐ Spawners are protected from explosions, pistons, and other block-destroying mechanics - they won't be lost to a creeper or a griefer.\
 ⭐ When you break a spawner, any loot stored inside is automatically sold rather than dropped - you won't lose your items.\
-⭐ Spawners must be placed inside a claimed area to keep them protected. Anyone who can build at the spawner's location can interact with it.\
-⭐ Stacking is the most efficient way to scale up - a maxed-out stack of 20 spawners at level 10 generates dramatically more than 20 individual level 1 spawners.
+⭐ Spawners must be placed inside a claimed area to keep them protected. Only the player who placed a spawner can open it, add to it or break it.\
+⭐ Stacking is the most efficient way to scale up - a full stack at level 10 generates dramatically more than the same number of level 1 spawners.

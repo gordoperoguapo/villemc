@@ -12,17 +12,17 @@ icon: money-bills
 
 You just spawned in with empty pockets. Your goal right now is to stack small, reliable income sources on top of each other. Nothing in this section requires any real upfront investment.
 
-**Pick Your Job**
+**Pick Your Path**
 
-Open `/jobs` and join a job. You can only hold one job at a time, so choose the one that matches how you actually play. Miner, Farmer, Woodcutter, and Hunter are all strong early picks since they pay you automatically for things you were going to do anyway. Your job levels up to 200 as you work it, and higher levels mean better payouts, so it pays to commit to one rather than hopping around. You also earn job points alongside your money, which you can spend on exclusive rewards in `/jobs shop`.
+Open `/paths` and pick Farmer, Fisher or Hunter. Your first pick is free and comes with a starter kit. Farmers sell crops for more, Fishers sell fish for more, and Hunters deal more damage to wildlife and find more heads. Each path has 10 levels, and your bonus grows with every one. Switching later costs $100,000 and has a 7 day wait, so choose the one that matches how you like to play.
 
 **Run the Envoys**
 
-Envoys are timed loot events that run every hour. When one starts, use `/envoy` to head to the envoy arena, where supply crates spawn for everyone to race toward. Crates are first come, first served and each one pays out money, claim blocks, crate keys, and even vbits. There are three tiers, and the rarer the crate the better the haul.
+Envoys are timed loot events that run every hour. When one starts, use `/envoy` to head to the envoy arena, where supply crates spawn for everyone to race toward. Crates are first come, first served and each one can pay out money, claim blocks, crate keys, and even vbits. There are three tiers, and the rarer the crate the better the haul.
 
-⭐ **Basic Crate** (Chest) - $100, claim blocks, a Reward Key, and a small vbits payout.\
-⭐ **Lucky Crate** (Ender Chest) - $500, more claim blocks, multiple keys including a Rare Key, and more vbits.\
-⭐ **Titan Crate** (Enchanting Table) - $1,000, a big claim block payout, five Reward Keys, a Cosmetic Key, and the largest vbits payout.
+⭐ **Basic Crate** (Chest) - $1,000, claim blocks, a Reward Key, and sometimes a little vbits.\
+⭐ **Lucky Crate** (Ender Chest) - $5,000, more claim blocks, multiple keys including a Rare Key, and a rare chance at vbits.\
+⭐ **Titan Crate** (Enchanting Table) - $10,000, a big claim block payout, five Reward Keys, a Cosmetic Key, and a rare chance at 0.5 vbits.
 
 An active envoy run can multiply an early game balance several times over in five minutes. Never skip one. Watch for the countdown warnings in chat so you are ready when it starts.
 
@@ -32,7 +32,7 @@ Voting is the best money-per-minute activity on the server and it scales with no
 
 **Work the Battle Pass**
 
-Open `/battlepass` and start knocking out quests. Daily quests refresh every day at noon and weekly quests rotate through the season, covering things like mining, farming, fishing, and hunting that you are already doing. Tier rewards on the free track include cash payouts up to $8,000, crate keys, minerals, and vbits. The Battle Pass is one of the few systems that pays out real money milestones just for playing normally, so claim your rewards regularly.
+Open `/battlepass` and start knocking out quests. Daily quests refresh every day at 5 AM Central and weekly quests rotate through the season, covering things like mining, farming, fishing, and hunting that you are already doing. Tier rewards on the free track include cash payouts up to $8,000, crate keys, minerals, and vbits. The Battle Pass is one of the few systems that pays out real money milestones just for playing normally, so claim your rewards regularly.
 
 **Claim Your Playtime Rewards**
 
@@ -40,17 +40,17 @@ Check `/rewards` as you play. Playtime milestones award crate keys just for bein
 
 **Hunt Mobs and Wildlife**
 
-Regular mob kills pay money on top of any Hunter job earnings. But the real early game secret is the custom wildlife roaming the world. Killing wildlife with a bow as the finishing blow awards crate keys, with a chance at Rare and even Ultra Rare keys. Check `/hunting` for the full wildlife guide. A bow, some arrows, and a walk through the wilderness is a legitimate income strategy from day one.
+Regular mob kills pay money. But the real early game secret is the custom wildlife roaming the world. Killing wildlife with a bow as the finishing blow awards crate keys, with a chance at Rare and even Ultra Rare keys. Animal heads are rare drops that sell for $85,000 or more at the Trophy Market. Check `/hunting` for the full wildlife guide. A bow, some arrows, and a walk through the wilderness is a legitimate income strategy from day one.
 
 **Start a Small Farm**
 
-Buy a few Planting Pots ($250 each) and cheap seeds from `/shop` under Farming. Seeds are investments, so expect a few harvests before you break even, then everything after that is pure profit. Garlic grows year round and is the perfect first crop while you learn the seasons. Check `/farming` for the full guide.
+Buy a few Planting Pots ($250 each) and cheap seeds from the Farming Shop in `/farming`, and sell your harvest with `/sellcrops`. Seeds are investments, so expect a few harvests before you break even, then everything after that is pure profit. Garlic grows year round and is the perfect first crop while you learn the seasons. Check `/farming` for the full guide.
 
 **Open Your Crates**
 
 All those keys you are collecting from envoys, votes, playtime, hunting, and the Battle Pass turn into money at the crates at spawn. Crates pay out cash, claim blocks, vbits, and keys to higher tier crates. Reward Keys in particular can chain upward into Rare, Ultra Rare, and Cosmetic keys, so opening them consistently is always worth it.
 
-⭐ **Early game goal:** A job you are leveling, a starter garlic farm, and a habit of never missing a vote, an envoy, or a daily quest. This combination should carry you comfortably into your first big purchases.
+⭐ **Early game goal:** A path you are leveling, a starter garlic farm, and a habit of never missing a vote, an envoy, or a daily quest. This combination should carry you comfortably into your first big purchases.
 
 ***
 
@@ -64,15 +64,11 @@ Reinvest your farming profits into more pots and higher tier seeds. Move up from
 
 **Get Serious About Fishing**
 
-Fishing is a full custom economy of its own. Every fish you catch has a sell value, and rarer catches at higher quality are worth serious money. Sell your haul with `/sellfish` whenever your bag fills up. The rod ladder is steep, starting around $500 for a beginner rod and climbing to $75,000 at the top, and every upgrade unlocks better and more valuable catches. Buy the best rod you can afford and reinvest your fishing profits into the next one. Check `/fishing` for the full guide.
-
-**Learn to Cook**
-
-The cooking system turns two cheap ingredients into dishes that sell for far more than their parts. Fish dishes sit at the top of the recipe list, which pairs perfectly with your fishing habit since you can choose between selling a catch raw or cooking it up for a bigger payout. Check the cooking guide for every recipe and its sell price.
+Fishing is a full custom economy of its own. Every fish you catch has a sell value, and rarer catches at higher quality are worth serious money. Sell your haul with `/sellfish` whenever your inventory fills up. The rod ladder is steep, starting around $500 for a beginner rod and climbing to $75,000 at the top, and every upgrade unlocks better and more valuable catches. Buy the best rod you can afford and reinvest your fishing profits into the next one. Check `/fishing` for the full guide.
 
 **Buy Your First Spawner**
 
-Spawners are the biggest money machines on Surviville, and this is the stage to enter. Spawners generate drops into their storage automatically, and selling that storage is steady income that accumulates whether you are grinding or not. Cheaper shop spawners pay themselves off within a few days of activity and then print profit forever. Buy the best one you can afford, keep the storage sold, and reinvest into upgrades or additional spawners. Spawner types not sold in the shop come from the Ultra Rare Crate's random spawner voucher.
+Spawners are the biggest money machines on Surviville, and this is the stage to enter. Spawners generate drops into their storage automatically, and selling that storage is steady income that accumulates whether you are grinding or not. Shop spawners start at $12,500. Buy the best one you can afford, keep the storage sold, and reinvest into upgrades or additional spawners. Spawner types not sold in the shop come from the Ultra Rare Crate's random spawner voucher.
 
 **Fill Orders**
 
@@ -88,7 +84,7 @@ Ready to become a merchant? You can create your own chest shops and sell directl
 
 **Fight the World Boss**
 
-Powerful bosses spawn three times a day, and everyone who participates earns rewards. Payouts are split across damage, tank, and support roles, so you do not need the best gear on the server to walk away with loot. Check `/raid` for info and `/raidtop` to see where you rank against other hunters.
+Powerful bosses spawn six times a day, and everyone who participates earns rewards. Payouts are split across damage, tank, and support roles, so you do not need the best gear on the server to walk away with loot. Use `/raid` to get to the arena and `/raidtop` to see where you rank against other hunters.
 
 ⭐ **Mid game goal:** An upgraded spawner or two, a serious multi-season farm, a mid tier rod, and your first sales to actual players. Your money should now grow even on days you barely log in.
 
@@ -104,19 +100,19 @@ Stack, upgrade, and expand your spawners up to your placement limit. Upgraded sp
 
 **Master Tier Farming**
 
-Move into the exotic crops. Dragon Fruit and the Red Packet Tree are the most valuable crops on the server, with the Red Packet Tree ruling the Winter season when most farms go quiet. Greenhouse Glass ($750,000) removes seasonal restrictions entirely so your best crops never stop, and top tier sprinklers and Deluxe fertilizers automate and amplify everything. At Gold Star quality with maxed infrastructure, a late game farm is a fortune on its own.
+Move into the exotic crops. Pineapple and the Red Packet Tree are the most valuable crops on the server, with the Red Packet Tree ruling the Winter season when most farms go quiet. Greenhouse Glass ($750,000) keeps the crop below it from withering when the season changes, and top tier sprinklers and Deluxe fertilizers automate and amplify everything. With maxed infrastructure, a late game farm is a fortune on its own.
 
 **Fish the Deep End**
 
-With a top tier rod you unlock the rarest and most valuable catches, including fish that can only be pulled from lava. Between rare fish sales, high quality multipliers, and cooking your catches into the top dishes, a dedicated fishing session at this level outearns almost any early game grind. Fishing competitions add prizes on top for the best anglers.
+With a top tier rod you unlock the rarest and most valuable catches, including fish that can only be pulled from lava. Between rare fish sales and high quality multipliers, a dedicated fishing session at this level outearns almost any early game grind. Fishing competitions add prizes on top for the best anglers.
 
 **Own the Boss Fights**
 
-With late game gear you can consistently top the damage boards at all three daily boss spawns. Regulars earn money, keys, and loot that is not available anywhere else, and `/raidtop` bragging rights come free with it.
+With late game gear you can consistently top the damage boards at the six daily boss spawns. Regulars earn money, keys, and loot that is not available anywhere else, and `/raidtop` bragging rights come free with it.
 
 **Play the Market Like a Trader**
 
-At this stage the player market becomes an income source of its own. Buy underpriced Auction House listings and relist them at their real value. Corner the market on items in demand, flip rare crate loot, and watch what the Rune Crate is offering each month since that loot rotates out forever and only becomes rarer. The richest players on the server make as much from trading as they do from grinding.
+At this stage the player market becomes an income source of its own. Buy underpriced Auction House listings and relist them at their real value. Corner the market on items in demand, flip rare crate loot, and watch what the limited crate at spawn is offering since that loot rotates out forever and only becomes rarer. The richest players on the server make as much from trading as they do from grinding.
 
 **Convert Everything**
 
